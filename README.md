@@ -1,7 +1,7 @@
 # Open Source Software Audit Project
 
-Student Name: Aryan  
-Roll Number: YOUR_ROLL_NUMBER  
+Student Name: Aryan Srivastava
+Roll Number: 24MEI10118
 Course: Open Source Software  
 
 Chosen Software: Python
